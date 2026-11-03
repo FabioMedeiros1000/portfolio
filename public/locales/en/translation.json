@@ -25,10 +25,6 @@
   "projects": {
     "title": "Projects",
     "itemsCard": {
-      "efood": {
-        "titleCard": "EFOOD",
-        "text": "eFood is an online store web application that allows users to explore restaurants and their dishes. With an interactive interface, users can sign up, log in, add dishes to their cart, and view details. Developed with React, Redux, and Node.js, the application uses PostgreSQL to store data securely and persistently. Thanks to database synchronization, the cart can be accessed across different devices, ensuring a seamless and integrated shopping experience."
-      },
       "contactList": {
         "titleCard": "Contact List",
         "text": "The Contact List is an intuitive and functional web application developed to ease the management of personal or professional contacts. With it, you can register, view, edit, and delete contacts, storing essential information such as name, email, and phone number. The user-friendly interface makes the experience simple and efficient, allowing you to organize your contacts quickly and practically."

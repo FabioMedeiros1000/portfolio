@@ -16,10 +16,6 @@ const ProjectsSection = () => {
 
   const items: Omit<CardProps, 'index'>[] = [
     {
-      titleCard: t('projects.itemsCard.efood.titleCard'),
-      text: t('projects.itemsCard.efood.text')
-    },
-    {
       titleCard: t('projects.itemsCard.contactList.titleCard'),
       text: t('projects.itemsCard.contactList.text')
     },
@@ -54,15 +50,6 @@ const ProjectsSection = () => {
   ]
 
   const modalItems: ModalProps[] = [
-    {
-      titleCard: t('projects.itemsCard.efood.titleCard'),
-      text: t('projects.itemsCard.efood.text'),
-      stacks: [logos.typescript, logos.react, logos.postgresql],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/efood',
-        demo: 'https://efood-flm.vercel.app/'
-      }
-    },
     {
       titleCard: t('projects.itemsCard.contactList.titleCard'),
       text: t('projects.itemsCard.contactList.text'),
