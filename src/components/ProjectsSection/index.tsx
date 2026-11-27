@@ -16,47 +16,32 @@ const ProjectsSection = () => {
 
   const items: Omit<CardProps, 'index'>[] = [
     {
-      titleCard: t('projects.itemsCard.contactList.titleCard'),
-      text: t('projects.itemsCard.contactList.text')
+      titleCard: t('projects.itemsCard.pythonChatbot.titleCard'),
+      text: t('projects.itemsCard.pythonChatbot.text')
     },
     {
       titleCard: t('projects.itemsCard.codeConnect.titleCard'),
       text: t('projects.itemsCard.codeConnect.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.todoList.titleCard'),
-      text: t('projects.itemsCard.todoList.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.imcCalculator.titleCard'),
-      text: t('projects.itemsCard.imcCalculator.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.disneyClone.titleCard'),
-      text: t('projects.itemsCard.disneyClone.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.quiz.titleCard'),
-      text: t('projects.itemsCard.quiz.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.filmeflix.titleCard'),
-      text: t('projects.itemsCard.filmeflix.text')
-    },
-    {
-      titleCard: t('projects.itemsCard.techbooks.titleCard'),
-      text: t('projects.itemsCard.techbooks.text')
     }
   ]
 
   const modalItems: ModalProps[] = [
     {
-      titleCard: t('projects.itemsCard.contactList.titleCard'),
-      text: t('projects.itemsCard.contactList.text'),
-      stacks: [logos.typescript, logos.react],
+      titleCard: t('projects.itemsCard.pythonChatbot.titleCard'),
+      text: t('projects.itemsCard.pythonChatbot.text'),
+      stacks: [
+        logos.python,
+        logos.fastapi,
+        logos.langchain,
+        logos.postgresql,
+        logos.react,
+        logos.typescript
+      ],
       links: {
-        github: 'https://github.com/FabioMedeiros1000/agenda-contatos-react',
-        demo: 'https://agenda-contatos-react-sr13.vercel.app/'
+        frontend:
+          'https://github.com/FabioMedeiros1000/chatbot-python-frontend',
+        backend: 'https://github.com/FabioMedeiros1000/chatbot-python-backend',
+        demo: 'https://chatbot-python-frontend.vercel.app/'
       }
     },
     {
@@ -67,61 +52,6 @@ const ProjectsSection = () => {
         github:
           'https://github.com/FabioMedeiros1000/code-connect-next/tree/main',
         demo: 'https://code-connect-next-theta.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.todoList.titleCard'),
-      text: t('projects.itemsCard.todoList.text'),
-      stacks: [logos.typescript, logos.react],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/todo-react',
-        demo: 'https://todo-react-peach-three.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.imcCalculator.titleCard'),
-      text: t('projects.itemsCard.imcCalculator.text'),
-      stacks: [logos.javascript, logos.react],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/calculadora-imc',
-        demo: 'https://calculadora-imc-flm.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.disneyClone.titleCard'),
-      text: t('projects.itemsCard.disneyClone.text'),
-      stacks: [logos.javascript],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/clone_disneyplus',
-        demo: 'https://clone-disneyplus-two-gamma.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.quiz.titleCard'),
-      text: t('projects.itemsCard.quiz.text'),
-      stacks: [logos.javascript],
-      links: {
-        github:
-          'https://github.com/FabioMedeiros1000/desafio-alura-gemini-quiz',
-        demo: 'https://desafio-alura-gemini-quiz.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.filmeflix.titleCard'),
-      text: t('projects.itemsCard.filmeflix.text'),
-      stacks: [logos.javascript],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/filmeflix-homem-aranha',
-        demo: 'https://filmeflix-homem-aranha.vercel.app/'
-      }
-    },
-    {
-      titleCard: t('projects.itemsCard.techbooks.titleCard'),
-      text: t('projects.itemsCard.techbooks.text'),
-      stacks: [],
-      links: {
-        github: 'https://github.com/FabioMedeiros1000/techbooks',
-        demo: 'https://fabio-techbooks.vercel.app/'
       }
     }
   ]

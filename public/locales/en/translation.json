@@ -25,37 +25,13 @@
   "projects": {
     "title": "Projects",
     "itemsCard": {
-      "contactList": {
-        "titleCard": "Contact List",
-        "text": "The Contact List is an intuitive and functional web application developed to ease the management of personal or professional contacts. With it, you can register, view, edit, and delete contacts, storing essential information such as name, email, and phone number. The user-friendly interface makes the experience simple and efficient, allowing you to organize your contacts quickly and practically."
+      "pythonChatbot": {
+        "titleCard": "Python Chatbot",
+        "text": "A chatbot specialized in programming, with a focus on Python. It has a free mode with usage limits, or works with your own OpenAI, Groq or Google Gemini key. The backend uses FastAPI and LangChain, with conversation history in PostgreSQL and guardrails against off-topic questions."
       },
       "codeConnect": {
         "titleCard": "Code-Connect",
         "text": "Code-Connect is an application developed with Next.js to display posts about programming as part of an Alura course. The project uses PostgreSQL and Prisma for data persistence, Docker for database containerization, and CSS Modules for modular styling. It offers features such as post navigation, likes, comments, search, and filtering."
-      },
-      "todoList": {
-        "titleCard": "To-do List",
-        "text": "This is a To-do List project developed in React, created using create-react-app. The goal of this project is to manage tasks, allowing users to create, edit, remove, and filter tasks based on different criteria."
-      },
-      "imcCalculator": {
-        "titleCard": "BMI Calculator",
-        "text": "This project is a simple Body Mass Index (BMI) calculator application, developed to help determine the user's weight category based on their height and weight."
-      },
-      "disneyClone": {
-        "titleCard": "Disney+ Clone",
-        "text": "Experience an immersive recreation of the Disney Plus interface, with features simulating the original navigation experience. This project highlights the integration of navigation, interactivity with JavaScript, and the use of modern front-end technologies."
-      },
-      "quiz": {
-        "titleCard": "Quiz",
-        "text": "Interactive Quiz developed for the challenge promoted by Alura's Dev Immersion in partnership with Google Gemini. The project is a dynamic quiz where players can choose categories, answer questions, and check the score at the end."
-      },
-      "filmeflix": {
-        "titleCard": "FilmeFlix",
-        "text": "An interactive and visually appealing landing page displaying Spider-Man movies, categorized by actor. It stands out for its creative design and listing and filtering functionalities."
-      },
-      "techbooks": {
-        "titleCard": "TechBooks",
-        "text": "TechBooks features an intuitive and responsive interface, where users can browse product categories such as smartphones, tablets, laptops, and PCs. The platform includes a dynamic and adaptable menu that makes it easier to search for specific products."
       }
     },
     "titleLabel": "Click here to see more details about the project"
@@ -98,7 +74,9 @@
     "links": "Useful Links",
     "button": {
       "github": "Project on Github",
-      "demo": "Project Demo"
+      "demo": "Project Demo",
+      "frontend": "Front-end on GitHub",
+      "backend": "Back-end on GitHub"
     }
   },
   "modalMessage": {
