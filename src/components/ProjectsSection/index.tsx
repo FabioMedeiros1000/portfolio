@@ -20,6 +20,10 @@ const ProjectsSection = () => {
       text: t('projects.itemsCard.pythonChatbot.text')
     },
     {
+      titleCard: t('projects.itemsCard.docChat.titleCard'),
+      text: t('projects.itemsCard.docChat.text')
+    },
+    {
       titleCard: t('projects.itemsCard.codeConnect.titleCard'),
       text: t('projects.itemsCard.codeConnect.text')
     }
@@ -42,6 +46,21 @@ const ProjectsSection = () => {
           'https://github.com/FabioMedeiros1000/chatbot-python-frontend',
         backend: 'https://github.com/FabioMedeiros1000/chatbot-python-backend',
         demo: 'https://chatbot-python-frontend.vercel.app/'
+      }
+    },
+    {
+      titleCard: t('projects.itemsCard.docChat.titleCard'),
+      text: t('projects.itemsCard.docChat.text'),
+      stacks: [
+        logos.python,
+        logos.fastapi,
+        logos.react,
+        logos.typescript,
+        logos.docker
+      ],
+      links: {
+        frontend: 'https://github.com/FabioMedeiros1000/doc-chat-ai',
+        backend: 'https://github.com/FabioMedeiros1000/doc-chat-ai-backend'
       }
     },
     {

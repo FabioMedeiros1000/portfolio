@@ -29,6 +29,10 @@
         "titleCard": "Python Chatbot",
         "text": "A chatbot specialized in programming, with a focus on Python. It has a free mode with usage limits, or works with your own OpenAI, Groq or Google Gemini key. The backend uses FastAPI and LangChain, with conversation history in PostgreSQL and guardrails against off-topic questions."
       },
+      "docChat": {
+        "titleCard": "Doc Chat AI",
+        "text": "A RAG chat over your own documents: upload PDF, DOCX or TXT files and ask questions, with streamed answers that show each step (searching, analyzing, writing). The backend uses FastAPI, Celery, Agno, MySQL, Qdrant and Redis; the frontend uses React and TypeScript. It works with Gemini, OpenRouter or OpenAI using your own key. There is no live demo: run everything with a single docker compose, following the repository README."
+      },
       "codeConnect": {
         "titleCard": "Code-Connect",
         "text": "Code-Connect is an application developed with Next.js to display posts about programming as part of an Alura course. The project uses PostgreSQL and Prisma for data persistence, Docker for database containerization, and CSS Modules for modular styling. It offers features such as post navigation, likes, comments, search, and filtering."

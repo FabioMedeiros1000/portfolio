@@ -11,7 +11,7 @@ export type ModalProps = {
   titleCard: string
   text: string
   stacks: string[]
-  links: { demo: string } & (
+  links: { demo?: string } & (
     | { github: string }
     | { frontend: string; backend: string }
   )
@@ -49,9 +49,13 @@ const ModalProject = forwardRef<ModalHandles, ModalProps>(
           <p>{text}</p>
           <h3>{t('modalProject.links')}</h3>
           <Links>
-            <a href={links.demo} target="_blank" tabIndex={-1}>
-              <Button variant="primary">{t('modalProject.button.demo')}</Button>
-            </a>
+            {links.demo && (
+              <a href={links.demo} target="_blank" tabIndex={-1}>
+                <Button variant="primary">
+                  {t('modalProject.button.demo')}
+                </Button>
+              </a>
+            )}
             {repositories.map(({ label, url }) => (
               <a key={url} href={url} target="_blank" tabIndex={-1}>
                 <Button variant="secondary">{label}</Button>
